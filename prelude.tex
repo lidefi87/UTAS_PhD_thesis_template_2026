@@ -1,0 +1,88 @@
+% prelude.tex (specification of which features in `imasphdthesis.sty' you
+% are using, your personal information, and your title & abstract)
+
+\nobibliography*
+
+% Specify features of `imasphdthesis.sty' you want to use: (*true or *fals)
+\titlepgtrue % main title page (required)
+\defemptypagetrue % include this for empty page (to have odd pages aligning with odd page numbers)
+\abswithesistrue % abstract to be bound with thesis (optional)
+\signaturepagetrue % page for declaration of originality (required)
+\copyrighttrue % copyright page (required)
+\coauthortrue % \coauthorfals if you don't need to declare co-authorship
+\acktrue % acknowledgments page (optional)
+\dectrue
+\tablecontentstrue % table of contents page (required)
+\tablespagetrue % table of contents page for tables (required only if you have tables)
+\figurespagetrue % table of contents page for figures (required only if you have figures)
+
+\title{YOUR THESIS TITLE GOES HERE} % use all capital letters
+\author{\textit{Your name goes here}} % use mixed upper & lower case
+\prevdegrees{Previous Educational Qualifications} % Used to specify your previous degrees...use mixed upper & lower case
+\advisor{Advisor 1} 
+\dept{Your School/Institute} % your academic department
+\date{\today} 
+%\submitdate{Jan, 2000} % alternatively: month & year of your thesis submission
+
+\newcommand{\defempty}{\thispagestyle{empty}}
+
+\newcommand{\abstextwithesis}
+{Basic abstract goes here. Can use paragraphs and normal \LaTeX
+commands.
+
+The abstract should outline the main approach and findings of the thesis and must be between 300 and 1000 words.
+
+For example, I looked at the problem $a^n+b^n=c^n$ and found some
+integer solutions for $n>2$! Suck on that Fermat!}
+
+% Example text for co-authorship declaration. Can be changed. 
+\newcommand{\coauthorship}
+{\noindent The following people and institutions contributed to the publication of work undertaken as part of this thesis:\\
+\begin{itemize}
+\item \textbf{PhD Candidate -} \textit{Your name}, Your affiliations.
+\item \textbf{Author 1 -} Advisor 1, Advisor 1 affiliations.
+\end{itemize}
+
+\pagebreak
+\noindent \textbf{Contribution of work by co-authors for each paper:}
+
+\noindent \textbf{Paper 1} located in Chapter \ref{chap2}: \textit{The next chapter}.\\
+\noindent Full citation: \bibentry{Adcroft2019}
+
+\vspace*{0.5cm}
+\noindent Author contributions:\\
+\noindent Conceived experiment and designed methodology: Candidate, Author 1\\
+\noindent Performed data analyses: Candidate \\
+\noindent Contributed computing resources and model data: Author 1\\
+\noindent Wrote the manuscript: Candidate \\
+\noindent Contributed to discussions and manuscript editing: Candidate, Author 1\\
+
+\noindent \textbf{Paper 2} located in Chapter \ref{chap3}: \textit{Another chapter}.\\
+\noindent Full citation: \bibentry{Agnew1997}
+
+\vspace*{0.5cm}
+\noindent Author contributions:\\
+\noindent Conceived the experiment: Candidate, Author 1\\
+\noindent Designed methodology: Candidate \\
+\noindent Methodology refinement: Author 1 \\
+\noindent Data curation: Candidate, Author 1 \\
+\noindent Performed data analyses: Candidate \\
+\noindent Wrote the manuscript: Candidate \\
+\noindent Contributed computing resources and model data: Author 1 \\
+\noindent Contributed to discussions and manuscript editing: Candidate, Author 1\\
+
+\newpage
+\thispagestyle{empty}
+}
+
+\newcommand{\acknowledgement}
+{Thank all your helpers here. The statement below in bold is mandatory if you received an RTP scholarship. Remove bolding as it is not required.
+
+\textbf{This research was supported by an Australian Government Research Training Program Scholarship: \url{https://doi.org/10.82133/C42F-K220}.}}
+
+\newcommand{\dedication}
+{A short dedication (no more than a sentence or two) is optional.}
+
+\beforepreface
+
+\afterpreface
