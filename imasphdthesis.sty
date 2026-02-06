@@ -160,6 +160,7 @@
 \newif\ifdefemptypage \defemptypagetrue 
 \newif\ifcopyright \copyrighttrue
 \newif\ifcoauthor \coauthortrue 
+\newif\ifethical \ethicaltrue 
 \newif\ifabswithesis \abswithesistrue
 \newif\ifack \acktrue
 \newif\ifdec \dectrue
@@ -299,6 +300,15 @@
     \coauthorship
 }
 
+% Command to make the statement of ethical conduct page
+\def\ethical{
+    \newpage
+    % Set up the default behavior for headers and footers
+    \thispagestyle{empty}
+    \prefacesection{Statement of Ethical Conduct}
+    \ethicalstat
+}
+
 % Command to make the acknowledgements page
 \def\ackpage{
     \newpage
@@ -325,6 +335,7 @@
 \ifsignaturepage\signaturepage\fi
 \ifcopyright\copyrightpage\fi
 \ifcoauthor\coauthor\fi
+\ifethical\ethical\fi
 \ifack\ackpage\fi
 \ifdec\decpage\fi
 }

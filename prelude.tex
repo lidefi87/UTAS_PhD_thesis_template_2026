@@ -3,15 +3,16 @@
 
 \nobibliography*
 
-% Specify features of `imasphdthesis.sty' you want to use: (*true or *fals)
+% Specify features of `imasphdthesis.sty' you want to use: (*true or *false)
 \titlepgtrue % main title page (required)
 \defemptypagetrue % include this for empty page (to have odd pages aligning with odd page numbers)
 \abswithesistrue % abstract to be bound with thesis (optional)
 \signaturepagetrue % page for declaration of originality (required)
 \copyrighttrue % copyright page (required)
-\coauthortrue % \coauthorfals if you don't need to declare co-authorship
+\coauthortrue % \coauthorfalse if you don't need to declare co-authorship
+\ethicaltrue % \ethicalfalse if you don't need to include ethics statement
 \acktrue % acknowledgments page (optional)
-\dectrue
+\dectrue % dedication page (optional)
 \tablecontentstrue % table of contents page (required)
 \tablespagetrue % table of contents page for tables (required only if you have tables)
 \figurespagetrue % table of contents page for figures (required only if you have figures)
@@ -74,6 +75,17 @@ integer solutions for $n>2$! Suck on that Fermat!}
 \newpage
 \thispagestyle{empty}
 }
+
+\newcommand{\ethicalstat}
+{[If your research required approval from an ethics committee, a statement including the ethics approval number(s) and any relevant codes/legislation must be included. Remove this section if not applicable.]
+
+The research associated with this thesis abides by the International and Australian codes on [human/animal] research, the [insert applicable guidelines – see listing below:]
+\begin{itemize}
+    \item guidelines by the Australian Government's Office of the Gene Technology Regulator
+    \item the National Statement on Ethical Conduct in Human Research
+    \item applicable state/territory legislation or body
+\end{itemize}
+and the rulings of the Safety, Ethics and Institutional Biosafety Committees of the University. [Ethics Approval No/s X and Y]}
 
 \newcommand{\acknowledgement}
 {Thank all your helpers here. The statement below in bold is mandatory if you received an RTP scholarship. Remove bolding as it is not required.
